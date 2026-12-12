@@ -1,0 +1,8 @@
+{
+  "scope": "校验 UTF-8，ASCII 字母数字转小写分组，其余非 ASCII 码点逐个输出。保留字节偏移，不做词典分词。",
+  "domain": "单字节 0 至 255 的合法性及失败输出。",
+  "mutant": [
+    "    if !valid(text) { return -1; }",
+    "    if text.len == 0 { return -1; }"
+  ]
+}
